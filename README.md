@@ -32,7 +32,6 @@ The website focuses on delivering a smooth browsing experience, attractive produ
 * **JavaScript (ES6+)**
 * **HTML5 & CSS3**
 * **Custom CSS**
-* Deployment via Netlify
 
 ---
 
@@ -62,7 +61,6 @@ This project was originally developed using WordPress and later converted into a
 2. Designed product showcase pages
 3. Optimized images and performance
 4. Exported static files
-5. Deployed on Netlify
 
 ---
 
@@ -72,13 +70,6 @@ This project was originally developed using WordPress and later converted into a
 * Improved user experience with responsive design
 * Optimized website speed for better performance
 * Ensured cross-browser compatibility
-
----
-
-## 📬 Contact
-
-* 💼 LinkedIn: https://linkedin.com/in/yourprofile
-* 📧 Email: [your-email@example.com](mailto:your-email@example.com)
 
 ---
 
